@@ -21,6 +21,13 @@ export const projects: Project[] = [
       'Produced a formal SOC analyst incident report documenting findings, MITRE mappings, and recommendations.',
     ],
     outcome: 'Detected 10,000+ security events in a single session with 100% detection rate across all simulated ATT&CK techniques. Custom rules fired with zero false negatives. Full XDR stack operational with automated threat response.',
+    screenshots: [
+      { src: '/portfolio/screenshots/soc-dashboard.png', caption: 'Wazuh Dashboard — Live agent monitoring & MITRE ATT&CK overview' },
+      { src: '/portfolio/screenshots/soc-alerts.png', caption: 'Security Events — Real-time alerts with MITRE technique tags' },
+      { src: '/portfolio/screenshots/soc-custom-rule.png', caption: 'Custom Rule 100010 — T1136.001 firing at Level 12' },
+      { src: '/portfolio/screenshots/soc-mitre.png', caption: 'MITRE ATT&CK Module — Detected techniques mapped' },
+      { src: '/portfolio/screenshots/soc-overview.png', caption: 'SOC Lab Overview — Full stack operational' },
+    ],
   },
   {
     id: 'sports-data-app',

@@ -1,4 +1,5 @@
-import { Shield, Code, Database, FileText, Star } from 'lucide-react';
+import { Shield, Code, Database, FileText, Star, ChevronLeft, ChevronRight } from 'lucide-react';
+import { useState } from 'react';
 import type { Project } from '../../types';
 import Card from './Card';
 import SkillBadge from './SkillBadge';
@@ -42,6 +43,8 @@ const categoryConfig = {
 export default function ProjectCard({ project, featured = false }: ProjectCardProps) {
   const cat = project.category ? categoryConfig[project.category] : null;
   const Icon = cat?.icon;
+  const [activeShot, setActiveShot] = useState(0);
+  const shots = project.screenshots ?? [];
 
   return (
     <Card className={`h-full flex flex-col relative overflow-hidden ${
@@ -109,6 +112,52 @@ export default function ProjectCard({ project, featured = false }: ProjectCardPr
           }`}>{project.outcome}</p>
         </div>
       </div>
+
+      {/* Screenshot gallery */}
+      {shots.length > 0 && (
+        <div className="mb-4">
+          <div className="relative rounded-lg overflow-hidden border border-slate-200 bg-slate-100">
+            <img
+              src={shots[activeShot].src}
+              alt={shots[activeShot].caption}
+              className="w-full object-cover max-h-56"
+            />
+            {shots.length > 1 && (
+              <>
+                <button
+                  onClick={() => setActiveShot((prev) => (prev - 1 + shots.length) % shots.length)}
+                  className="absolute left-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white rounded-full p-1 transition-colors"
+                  aria-label="Previous screenshot"
+                >
+                  <ChevronLeft size={16} />
+                </button>
+                <button
+                  onClick={() => setActiveShot((prev) => (prev + 1) % shots.length)}
+                  className="absolute right-2 top-1/2 -translate-y-1/2 bg-black/50 hover:bg-black/70 text-white rounded-full p-1 transition-colors"
+                  aria-label="Next screenshot"
+                >
+                  <ChevronRight size={16} />
+                </button>
+                <div className="absolute bottom-2 left-0 right-0 flex justify-center gap-1">
+                  {shots.map((_, i) => (
+                    <button
+                      key={i}
+                      onClick={() => setActiveShot(i)}
+                      className={`w-1.5 h-1.5 rounded-full transition-colors ${
+                        i === activeShot ? 'bg-white' : 'bg-white/50'
+                      }`}
+                      aria-label={`Screenshot ${i + 1}`}
+                    />
+                  ))}
+                </div>
+              </>
+            )}
+          </div>
+          <p className="text-xs text-slate-500 mt-1.5 text-center italic">
+            {shots[activeShot].caption}
+          </p>
+        </div>
+      )}
 
       <div className="pt-4 border-t border-slate-100">
         <div className="flex flex-wrap gap-2">

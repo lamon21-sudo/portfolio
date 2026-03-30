@@ -39,6 +39,7 @@ export interface Project {
   category?: 'security' | 'fullstack' | 'data' | 'analysis';
   highlight?: string;
   githubUrl?: string;
+  screenshots?: { src: string; caption: string }[];
 }
 
 export interface Experience {
