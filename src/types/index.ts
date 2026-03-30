@@ -35,6 +35,10 @@ export interface Project {
   description: string;
   responsibilities: string[];
   outcome: string;
+  featured?: boolean;
+  category?: 'security' | 'fullstack' | 'data' | 'analysis';
+  highlight?: string;
+  githubUrl?: string;
 }
 
 export interface Experience {
