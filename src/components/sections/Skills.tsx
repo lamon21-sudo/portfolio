@@ -1,9 +1,12 @@
-import { Cloud, Wrench, Monitor, Heart } from 'lucide-react';
+import { Cloud, Wrench, Monitor, Heart, Brain, Shield, Code2 } from 'lucide-react';
 import { skillCategories } from '../../data/skills';
 import SectionHeading from '../ui/SectionHeading';
 import SkillBadge from '../ui/SkillBadge';
 
 const categoryIcons = {
+  ai: Brain,
+  security: Shield,
+  dev: Code2,
   cloud: Cloud,
   support: Wrench,
   software: Monitor,
@@ -11,6 +14,9 @@ const categoryIcons = {
 };
 
 const categoryColors = {
+  ai: 'bg-violet-100 text-violet-600',
+  security: 'bg-red-100 text-red-600',
+  dev: 'bg-cyan-100 text-cyan-600',
   cloud: 'bg-blue-100 text-blue-600',
   support: 'bg-green-100 text-green-600',
   software: 'bg-purple-100 text-purple-600',
@@ -23,7 +29,7 @@ export default function Skills() {
       <div className="section-container">
         <SectionHeading
           title="Technical Skills"
-          subtitle="A comprehensive toolkit for IT support and systems operations"
+          subtitle="AI engineering, cybersecurity, and cloud — built hands-on"
         />
 
         <div className="grid md:grid-cols-2 gap-8">

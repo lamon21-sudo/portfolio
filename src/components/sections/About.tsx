@@ -1,22 +1,22 @@
-import { Target, BookOpen, Users } from 'lucide-react';
+import { Shield, Brain, Cloud } from 'lucide-react';
 import SectionHeading from '../ui/SectionHeading';
 
 export default function About() {
   const highlights = [
     {
-      icon: Target,
-      title: 'Career Focus',
-      description: 'Seeking entry-level IT Analyst, Help Desk Support, or IT Support Technician roles where I can apply my technical skills and grow professionally.',
+      icon: Brain,
+      title: 'AI Engineering',
+      description: 'Building, evaluating, and integrating AI/LLM-based solutions with hands-on experience in agentic workflows, multi-agent pipelines, and MLOps practices at BAE Systems.',
     },
     {
-      icon: BookOpen,
-      title: 'Continuous Learning',
-      description: 'Committed to expanding my knowledge through certifications and hands-on experience with modern enterprise technologies.',
+      icon: Shield,
+      title: 'Cybersecurity',
+      description: 'Threat detection and network analysis through self-built SIEM and pentesting labs mapped to MITRE ATT&CK, grounded in NIST 800-53 and RMF — validated by CompTIA Security+ and SecAI+.',
     },
     {
-      icon: Users,
-      title: 'Customer-First Mindset',
-      description: 'Strong communicator dedicated to understanding user needs and delivering effective technical solutions.',
+      icon: Cloud,
+      title: 'Multi-Cloud Practitioner',
+      description: 'Applying cloud and MLOps practices across AWS (Amazon Bedrock), Microsoft Azure (DP-100 Certified), and Google Cloud Platform to build and deploy AI engineering prototypes.',
     },
   ];
 
@@ -25,16 +25,17 @@ export default function About() {
       <div className="section-container">
         <SectionHeading
           title="About Me"
-          subtitle="Driven by technology, focused on solutions"
+          subtitle="At the intersection of cybersecurity and AI engineering"
         />
 
         <div className="max-w-3xl mx-auto text-center mb-12">
           <p className="text-lg text-slate-600 leading-relaxed">
-            As a Business Information Systems student at Bowie State University, I combine academic knowledge
-            with practical experience in IT support and digital operations. My certifications in Microsoft Azure
-            and CompTIA Tech+ demonstrate my commitment to building a strong foundation in enterprise technology.
-            I thrive in fast-paced environments and am passionate about troubleshooting technical challenges
-            and helping users succeed with technology.
+            I'm a Business Information Systems senior at Bowie State University focused on building AI systems
+            and securing them. Currently an AI Engineer Intern at BAE Systems' LEAP Program, I design
+            multi-agent automation pipelines, integrate and evaluate LLM APIs, and apply MLOps practices
+            in a defense technology environment. My self-built SIEM and pentesting labs — mapped to MITRE
+            ATT&CK — complement four active certifications spanning AI security, cloud, and threat detection.
+            I'm seeking roles in AI security, AI engineering, or applied machine learning.
           </p>
         </div>
 

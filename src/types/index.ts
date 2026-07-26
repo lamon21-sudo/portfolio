@@ -11,12 +11,12 @@ export interface PersonalInfo {
 
 export interface Skill {
   name: string;
-  category: 'cloud' | 'support' | 'software' | 'soft';
+  category: 'cloud' | 'ai' | 'security' | 'dev' | 'support' | 'software' | 'soft';
 }
 
 export interface SkillCategory {
   title: string;
-  category: 'cloud' | 'support' | 'software' | 'soft';
+  category: 'cloud' | 'ai' | 'security' | 'dev' | 'support' | 'software' | 'soft';
   skills: string[];
 }
 

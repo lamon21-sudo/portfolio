@@ -20,6 +20,7 @@ export default function CertificationCard({ certification }: CertificationCardPr
 
         <p className="text-sm text-slate-600 mb-2">
           Issued by {certification.issuer}
+          {certification.date && <span className="text-slate-400"> · {certification.date}</span>}
         </p>
 
         <div className="flex items-center gap-2 text-sm text-slate-500">
